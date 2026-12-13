@@ -2,3 +2,10 @@ node_modules/
 *.log
 *.tgz
 .DS_Store
+.env*
+memory/
+role/
+backups/
+*.jsonl
+manifest.json
+*.zip
